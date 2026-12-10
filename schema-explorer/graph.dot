@@ -103,7 +103,7 @@ digraph {
   "Shortcut" [label="{Shortcut|:keyCode number?\l:ctrlKey boolean?\l:shiftKey boolean?\l:altKey boolean?\l:metaKey boolean?\l}", fillcolor="#fff0cd"]
   "Shortcuts" [label="{Shortcuts|[:map-of [:enum \"Mac\" \"Win\" \"Linux\" \"All\"] [:vector [:ref \"Shortcut\"]]]\l}", fillcolor="#fff0cd"]
   "Snap" [label="{Snap|:active boolean?\l:options [:ref \"SnapOptions\"]\l}", fillcolor="#fff0cd"]
-  "SnapOption" [label="{SnapOption|[:enum :centers :midpoints :corners :nodes :alignment :grid :guides]\l}", fillcolor="#fff0cd"]
+  "SnapOption" [label="{SnapOption|[:enum :centers :centroids :midpoints :corners :nodes :alignment :grid :guides]\l}", fillcolor="#fff0cd"]
   "SnapOptions" [label="{SnapOptions|[:set [:ref \"SnapOption\"]]\l}", fillcolor="#fff0cd"]
   "Snapping" [label="{Snapping|:kdtree [:maybe map?]\l:viewbox-kdtree [:maybe map?]\l:x-tree [:maybe map?]\l:y-tree [:maybe map?]\l:snapping-points-cache map?\l:nearest-neighbor-offset [:maybe [:ref \"Vec2\"]]\l:nearest-neighbor [:maybe [:ref \"NearestNeighbor\"]]\l:nearest-neighbors [:sequential [:ref \"NearestNeighbor\"]]\l:nearest-x [:maybe [:ref \"AxisMatch\"]]\l:nearest-y [:maybe [:ref \"AxisMatch\"]]\l}", fillcolor="#fff0cd"]
   "State" [label="{State|[:enum :idle :translate :clone :scale :select :create :edit :type :pan :rotate]\l}", fillcolor="#fff0cd"]
